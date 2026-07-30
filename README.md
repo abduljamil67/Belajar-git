@@ -1,2 +1,8 @@
-Halo,nama saya abdul sedang belajar git dan github
-aku suka kendrick lamar
+\-Abdul Jamil Febriansyah
+
+\-XI RPL 1
+
+\-hiking/mendengarkan music
+
+\-ironman
+
