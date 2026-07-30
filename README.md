@@ -4,5 +4,5 @@
 
 \-hiking/mendengarkan music
 
-\-ironman
+\-ironman atau mengumpulkan infinity stones
 
